@@ -25,14 +25,14 @@ GROUPS = {
 }
 
 PROFILE_FILES = {
-    1:"Data_HT2026/Group1/Profile.txt"
-    2:"Data_HT2026/Group2/Profile.txt"
-    3:"Data_HT2026/Group3/Profile.txt"
-    4:"Data_HT2026/Group4/Profile.txt"
-    5:"Data_HT2026/Group5/Profile.txt"
-    6:"Data_HT2026/Group6/Profile.txt"
-    7:"Data_HT2026/Group7/Profile.txt"
-    8:"Data_HT2026/Group8/Profile.txt"
-    9:"Data_HT2026/Group9/Profile.txt"
-    10:"Data_HT2026/Group10/Profile.txt"
+    1:"Group1/Profile.txt"
+    2:"Group2/Profile.txt"
+    3:"Group3/Profile.txt"
+    4:"Group4/Profile.txt"
+    5:"Group5/Profile.txt"
+    6:"Group6/Profile.txt"
+    7:"Group7/Profile.txt"
+    8:"Group8/Profile.txt"
+    9:"Group9/Profile.txt"
+    10:"Group10/Profile.txt"
 }
